@@ -3,12 +3,19 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e.svg)](LICENSE)
 [![Twilio: ConversationRelay + Voice + SMS](https://img.shields.io/badge/Twilio-ConversationRelay_%2B_Voice_%2B_SMS-f22f46.svg)](src/aegis_relay_server.py)
 [![Benchmark: 200/200 Calls Passed](https://img.shields.io/badge/200--Call_Benchmark-200%2F200_Passed-06b6d4.svg)](artifacts/simulation_benchmark_report.json)
+[![YouTube Demo (1m 36s)](https://img.shields.io/badge/YouTube_Demo-1m_36s_Voice_%2B_DTMF-ff0000.svg?logo=youtube)](https://youtu.be/ydvK9v5iQl8)
 [![Live Voice Console](https://img.shields.io/badge/Live_Console-GitHub_Pages_%2B_Web_Speech-f59e0b.svg)](https://niqhter.github.io/twilio-aegis-relay/)
 
 **Real-Time Bidirectional Twilio ConversationRelay Voice AI Hotline for Municipal & Utility Rapid Dispatch**  
 *Built for the Devpost Twilio Voice AI Hackathon — Track 1: The Voice AI Agent (MIT License)*
 
 ![AEGIS-RELAY Cover](assets/gallery/00_Devpost_Cover_Thumbnail_3x2.png)
+
+
+## Live Demo Video (1m 36s — Spoken English Dialogue & ITU-T DTMF Audio)
+
+- **Watch on YouTube**: [https://youtu.be/ydvK9v5iQl8](https://youtu.be/ydvK9v5iQl8) (https://www.youtube.com/watch?v=ydvK9v5iQl8)
+- **Highlights**: `[00:00:01]` Incoming Emergency & Missing-Address Slot Fill • `[00:00:20]` Mid-Sentence Barge-In & Unheard-Ticket Recovery • `[00:00:33]` 4-Digit DTMF Lookup & Live `tr-TR` Language Switch • `[00:00:48]` Omnichannel SMS + WebRTC JWT + HMAC • `[00:01:05]` Spoken Prompt-Injection Guard & Warm Supervisor Handoff • `[00:01:20]` 200/200 Automated Suite Summary
 
 ## 1. Engineering Highlights
 1. **Native Twilio ConversationRelay Protocol (`<Connect><ConversationRelay .../></Connect>`)**: Semantic `turnDetection="true"`, `echoPromptFiltering="true"`, `partialPrompts="true"` (`turn-state`), `applicationReconnect="true"`, preemptible `play` earcons, `sendDigits` IVR extensions, and `X-Twilio-Signature` HMAC-SHA1 verification on both HTTP and WebSocket upgrades.

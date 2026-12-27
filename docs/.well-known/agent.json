@@ -1,7 +1,7 @@
 {
   "schema": "aegis-voice-agent-card/v1",
   "name": "AEGIS-RELAY",
-  "version": "v3.1.0",
+  "version": "v3.2.0",
   "hackathon": "Devpost Twilio Voice AI Hackathon 2027",
   "track": "Track 1: The Voice AI Agent",
   "license": "MIT",
@@ -26,5 +26,7 @@
     "book_field_inspection",
     "escalate_human_supervisor",
     "voice_safety_guard"
-  ]
+  ],
+  "official_title": "AEGIS-RELAY: Twilio ConversationRelay Voice AI Hotline",
+  "demo_video_url": "https://youtu.be/ydvK9v5iQl8"
 }
