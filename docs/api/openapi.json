@@ -1,0 +1,48 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "AEGIS-RELAY Twilio ConversationRelay Voice AI Hotline API",
+    "version": "v3.1.0",
+    "license": {
+      "name": "MIT",
+      "url": "https://github.com/NiqHteR/twilio-aegis-relay/blob/main/LICENSE"
+    }
+  },
+  "paths": {
+    "/twiml/voice": {
+      "post": {
+        "summary": "Twilio Programmable Voice Webhook returning <Connect><ConversationRelay/></Connect> TwiML"
+      }
+    },
+    "/twiml/connect-status": {
+      "post": {
+        "summary": "Warm Supervisor Handoff & Session Completion Callback"
+      }
+    },
+    "/ws/conversation-relay": {
+      "get": {
+        "summary": "Bidirectional RFC-6455 Twilio ConversationRelay WebSocket Endpoint"
+      }
+    },
+    "/api/voice/token": {
+      "get": {
+        "summary": "Twilio Voice JS SDK (WebRTC Browser Softphone) HS256 FPA JWT Access Token Minter"
+      }
+    },
+    "/api/call/trigger": {
+      "post": {
+        "summary": "Outbound Live PSTN Verification Call Trigger via Twilio REST /Calls.json"
+      }
+    },
+    "/api/state": {
+      "get": {
+        "summary": "PII-Masked SQLite Municipal Dispatch & Field Inspection Ledger"
+      }
+    },
+    "/healthz": {
+      "get": {
+        "summary": "Relay Readiness & Credential Health Probe"
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+  <Connect action="https://niqhter.github.io/twilio-aegis-relay/twiml/connect-status">
+    <ConversationRelay url="wss://aegis-relay.example.com/ws/conversation-relay" welcomeGreeting="Aegis Municipal Rapid Response Hotline. Report an emergency, check a four-digit ticket code, or press 3 for Turkish." welcomeGreetingInterruptible="any" ttsProvider="google" voice="en-US-Journey-O" transcriptionProvider="deepgram" speechModel="nova-2-general" interruptible="any" reportInputDuringAgentSpeech="any" turnDetection="true" eotThreshold="0.7" turnMinSilence="400" speechTimeout="1200" echoPromptFiltering="true" dtmfDetection="true" partialPrompts="true" includeInPrompt="turn-state" partialPromptOnHangup="true" applicationReconnect="true">
+      <Language code="en-US" ttsProvider="google" voice="en-US-Journey-O" transcriptionProvider="deepgram" speechModel="nova-2-general" />
+      <Language code="tr-TR" ttsProvider="google" voice="tr-TR-Standard-A" transcriptionProvider="deepgram" speechModel="nova-2-general" />
+      <Parameter name="hackathon_track" value="Track1_The_Voice_AI_Agent" />
+    </ConversationRelay>
+  </Connect>
+</Response>

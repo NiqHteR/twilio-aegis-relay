@@ -1,0 +1,12 @@
+name: AEGIS-RELAY ConversationRelay CI
+on: [push, pull_request]
+jobs:
+  verify-relay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run Unit + 8-Scenario E2E + 200-Call Benchmark Suite
+        run: python3 tests/test_e2e_relay.py

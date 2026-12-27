@@ -1,0 +1,4 @@
+# Core server, RFC-6455 WebSocket, X-Twilio-Signature, and WebRTC HS256 JWT run on 100% Python 3.10+ stdlib.
+# Optional packages:
+twilio>=9.3.0
+matplotlib>=3.8.0

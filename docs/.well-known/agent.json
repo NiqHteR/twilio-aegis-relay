@@ -1,0 +1,30 @@
+{
+  "schema": "aegis-voice-agent-card/v1",
+  "name": "AEGIS-RELAY",
+  "version": "v3.1.0",
+  "hackathon": "Devpost Twilio Voice AI Hackathon 2027",
+  "track": "Track 1: The Voice AI Agent",
+  "license": "MIT",
+  "repository": "https://github.com/NiqHteR/twilio-aegis-relay",
+  "live_console": "https://niqhter.github.io/twilio-aegis-relay/",
+  "twilio_stack": [
+    "Programmable Voice TwiML",
+    "ConversationRelay Bidirectional WebSocket",
+    "Programmable SMS Dispatch Receipts",
+    "Voice JS SDK WebRTC HS256 JWT",
+    "X-Twilio-Signature HMAC-SHA1 Security"
+  ],
+  "languages": [
+    "en-US",
+    "tr-TR"
+  ],
+  "tools": [
+    "request_missing_slot",
+    "create_dispatch_ticket",
+    "barge_in_context_recovery",
+    "check_ticket_status",
+    "book_field_inspection",
+    "escalate_human_supervisor",
+    "voice_safety_guard"
+  ]
+}

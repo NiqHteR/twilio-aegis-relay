@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "AEGIS-RELAY v2.0.0: Real-Time Bidirectional Twilio ConversationRelay Voice AI Hotline"
+authors:
+  - family-names: Yabanoglu
+    given-names: Erkan
+license: MIT
+repository-code: "https://github.com/NiqHteR/twilio-aegis-relay"

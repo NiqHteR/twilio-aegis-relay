@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "mode": "STANDBY_AWAITING_CREDENTIALS",
+  "message": "Populate TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, TWILIO_PHONE_NUMBER, PUBLIC_BASE_URL in .env and run `--call +905XXXXXXXXX` for instant live PSTN call verification.",
+  "ws_url_configured": "wss://aegis-relay.example.com/ws/conversation-relay"
+}

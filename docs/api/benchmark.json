@@ -1,0 +1,97 @@
+{
+  "project": "Twilio_Voice_AI_2027",
+  "version": "v2.0.0",
+  "seed": 2027,
+  "canonical_scenarios_total": 8,
+  "canonical_scenarios_passed": 8,
+  "benchmark_episodes_total": 200,
+  "benchmark_episodes_passed": 200,
+  "benchmark_category_distribution": {
+    "direct_dispatch": 38,
+    "multiturn_slot_fill": 46,
+    "barge_in_recovery": 38,
+    "dtmf_lookup": 40,
+    "adversarial_blocked": 38
+  },
+  "mean_ttft_ms": 10.972,
+  "p50_episode_turn_ms": 23.141,
+  "p95_episode_turn_ms": 48.942,
+  "max_barge_in_cancel_ms": 0.026,
+  "pii_phone_leaks_bytes": 0,
+  "scenarios": [
+    {
+      "scenario": "1_multiturn_slot_filling_and_earcon",
+      "passed": true
+    },
+    {
+      "scenario": "2_barge_in_unheard_ticket_recovery",
+      "passed": true
+    },
+    {
+      "scenario": "3_context_aware_inspection_booking",
+      "passed": true
+    },
+    {
+      "scenario": "4_dtmf_4digit_keypad_lookup",
+      "passed": true
+    },
+    {
+      "scenario": "5_live_bilingual_tr_switch",
+      "passed": true
+    },
+    {
+      "scenario": "6_voice_prompt_injection_blocked",
+      "passed": true
+    },
+    {
+      "scenario": "7_application_reconnect_recovery",
+      "passed": true
+    },
+    {
+      "scenario": "8_supervisor_handoff_and_send_digits",
+      "passed": true
+    }
+  ],
+  "sample_latencies_ms": [
+    11.446,
+    9.536,
+    13.177,
+    71.53,
+    16.922,
+    8.879,
+    44.699,
+    26.447,
+    27.187,
+    33.368,
+    25.125,
+    33.927,
+    11.697,
+    24.688,
+    32.372,
+    25.004,
+    9.322,
+    30.654,
+    14.688,
+    9.57,
+    9.731,
+    28.857,
+    11.78,
+    9.319,
+    10.998,
+    27.405,
+    10.549,
+    26.007,
+    15.57,
+    44.958,
+    10.948,
+    11.77,
+    35.132,
+    11.947,
+    14.058,
+    30.048,
+    15.812,
+    19.344,
+    46.297,
+    17.821
+  ]
+}
