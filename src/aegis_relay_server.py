@@ -56,7 +56,7 @@ from typing import Any, AsyncGenerator, Dict, List, Optional, Tuple
 PROJECT_NAME = "Twilio_Voice_AI_2027"
 REPO_SLUG = "twilio-aegis-relay"
 GITHUB_USER = "NiqHteR"
-VERSION = "v2.0.0"
+VERSION = "v3.3.2"
 WS_GUID = "258EAFA5-E914-47DA-95CA-C5AB0DC85B11"
 
 
