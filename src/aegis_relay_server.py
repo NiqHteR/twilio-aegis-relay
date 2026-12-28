@@ -56,7 +56,7 @@ from typing import Any, AsyncGenerator, Dict, List, Optional, Tuple
 PROJECT_NAME = "Twilio_Voice_AI_2027"
 REPO_SLUG = "twilio-aegis-relay"
 GITHUB_USER = "NiqHteR"
-VERSION = "v3.3.2"
+VERSION = "v3.3.8"
 WS_GUID = "258EAFA5-E914-47DA-95CA-C5AB0DC85B11"
 
 
@@ -1190,7 +1190,7 @@ class AegisConversationRelayServer:
             return
 
         if path == "/api/voice/token":
-            q = dict(urllib.parse.parse_qsl(query))
+            q = dict(urllib.parse.parse_qsl(query, keep_blank_values=True))
             identity = q.get("identity", "judge_webrtc_client")
             if self.cfg.has_webrtc_credentials:
                 jwt_tok = mint_twilio_voice_webrtc_jwt(
@@ -1212,7 +1212,7 @@ class AegisConversationRelayServer:
             return
 
         if path == "/twiml/voice":
-            form_params = dict(urllib.parse.parse_qsl(body_bytes.decode("utf-8", errors="ignore")))
+            form_params = dict(urllib.parse.parse_qsl(body_bytes.decode("utf-8", errors="ignore"), keep_blank_values=True))
             if self.cfg.enforce_signature and self.cfg.twilio_auth_token:
                 sig = headers.get("x-twilio-signature", "")
                 expected_url = f"{self.cfg.public_base_url}/twiml/voice"
@@ -1236,7 +1236,7 @@ class AegisConversationRelayServer:
             return
 
         if path == "/twiml/connect-status":
-            form_params = dict(urllib.parse.parse_qsl(body_bytes.decode("utf-8", errors="ignore")))
+            form_params = dict(urllib.parse.parse_qsl(body_bytes.decode("utf-8", errors="ignore"), keep_blank_values=True))
             if form_params.get("HandoffData"):
                 twiml = '<?xml version="1.0" encoding="UTF-8"?>\n<Response><Say>Connecting you to the on duty dispatch supervisor now.</Say></Response>'
             else:

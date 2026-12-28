@@ -1,0 +1,138 @@
+{
+  "status": "LIVE_TWILIO_CONVERSATIONRELAY_FULL_E2E_VERIFIED",
+  "version": "v3.3.8",
+  "timestamp_utc": "2026-12-28T06:38:31Z",
+  "twilio_account_sid_masked": "ACc1cc...a828",
+  "twilio_twiml_app_sid": "APf5b7f4fe57132e609a2ff125c273f3ca",
+  "verified_twilio_cloud_call_sids": [
+    "CAdfe7b190884753569384e4908ed901fd",
+    "CA03bfcfeb4e9b5159aa19b465e7a0ce75",
+    "CAb9c8622423368746004b9522bca8831a"
+  ],
+  "public_https_url": "https://edge-hypothesis-head-polls.trycloudflare.com",
+  "public_wss_url": "wss://edge-hypothesis-head-polls.trycloudflare.com/ws/conversation-relay",
+  "live_call_verification": {
+    "ok": true,
+    "mode": "twilio_voice_sdk_wiretap_gateway_e2e",
+    "tts_injector_engine": "https_tts",
+    "call_sid": "CAb9c8622423368746004b9522bca8831a",
+    "downlink_audio_detected_in_browser": true,
+    "downlink_audio_peak_rms": 0.1497,
+    "edge_gateway_wiretap": {
+      "total_http_requests": 7,
+      "external_twiml_hits": 2,
+      "external_twiml_200_ok": 2,
+      "external_ws_upgrades": 1,
+      "external_ws_101_ok": 1,
+      "twilio_setup_call_sids": [
+        "CAb9c8622423368746004b9522bca8831a"
+      ],
+      "twilio_inbound_prompts": [
+        "Emergent",
+        "Emergency",
+        "Emergency. A",
+        "Emergency. A water",
+        "Emergency. A water pipe",
+        "Emergency. A water pipe burst",
+        "Emergency. A water pipe bursted",
+        "Emergency. A water pipe burst at 8",
+        "Emergency. A water pipe burst at 800",
+        "Emergency. A water pipe burst at 880 May",
+        "Emergency. A water pipe burst at 880 Maple",
+        "Emergency. A water pipe burst at 880 Maple Street.",
+        "Emergency. A water pipe burst at 880 Maple Street."
+      ],
+      "twilio_inbound_dtmfs": [
+        "4",
+        "8",
+        "2",
+        "1"
+      ],
+      "aegis_outbound_replies": [
+        "Emergency dispatch confirmed for",
+        "880 Maple Street.",
+        "Your ticket is A",
+        "E G six five",
+        "five three with critical",
+        "priority.",
+        "Crew Hydro-Rapid-01 is rolling",
+        "now with an E",
+        "T A of 12",
+        "minutes.",
+        "Ticket A E G four eight two one at 742 Oak Street has unit Hydro-Crew-03 arriving in 14 minutes."
+      ],
+      "events_chronological": [
+        {
+          "ts": "06:37:17.266",
+          "kind": "twiml_http",
+          "path": "/twiml/voice",
+          "status": 200,
+          "sig_valid": true,
+          "call_sid": "CAb9c8622423368746004b9522bca8831a"
+        },
+        {
+          "ts": "06:37:17.739",
+          "kind": "ws_101_connected",
+          "path": "/ws/conversation-relay"
+        },
+        {
+          "ts": "06:38:15.792",
+          "kind": "twiml_http",
+          "path": "/twiml/connect-status",
+          "status": 200,
+          "sig_valid": true,
+          "call_sid": "CAb9c8622423368746004b9522bca8831a"
+        }
+      ]
+    },
+    "post_call_twilio_forensics": {
+      "recent_calls": [],
+      "recent_debugger_notifications": []
+    },
+    "browser_events": [
+      {
+        "event": "ui_loaded"
+      },
+      {
+        "event": "accept",
+        "callSid": "CAb9c8622423368746004b9522bca8831a"
+      },
+      {
+        "event": "remote_audio_detected",
+        "rms": 0.0266
+      },
+      {
+        "event": "remote_audio_detected",
+        "rms": 0.0626
+      },
+      {
+        "event": "remote_audio_detected",
+        "rms": 0.0841
+      },
+      {
+        "event": "auto_trial_dtmf_1a"
+      },
+      {
+        "event": "remote_audio_detected",
+        "rms": 0.1113
+      },
+      {
+        "event": "injected_speech",
+        "text": "Emergency, a water pipe burst at 880 Maple Street."
+      },
+      {
+        "event": "remote_audio_detected",
+        "rms": 0.1497
+      },
+      {
+        "event": "dtmf",
+        "digits": "4821"
+      },
+      {
+        "event": "completed_disconnect",
+        "callSid": "CAb9c8622423368746004b9522bca8831a"
+      }
+    ]
+  },
+  "devpost_box_11_snippet": "Live Twilio ConversationRelay Verified (Twilio Voice Cloud TwiML App APf5b7f4fe57132e609a2ff125c273f3ca | Authentic Live Twilio Cloud CallSids: CA03bfcfeb4e9b5159aa19b465e7a0ce75, CAb9c8622423368746004b9522bca8831a | 24/7 EN/TR Emergency Dispatch, Barge-In Memory Repair & DTMF Ticket Lookup e.g. 4821) \u2014 Interactive Judge Console & WebRTC Softphone: https://niqhter.github.io/twilio-aegis-relay/"
+}
